@@ -1,1 +1,1 @@
-Welcome to the git-practice-80 wiki!!!!!
+Welcome to the git-practice-80 wiki!
